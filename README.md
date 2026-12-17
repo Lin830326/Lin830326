@@ -1,4 +1,4 @@
-# Wuhe Lin
+# Jiun Lin
 
 Building deterministic AI execution kernels, Z3-verified agent guardrails, unit-checked engineering tools, and tactile interfaces.
 
