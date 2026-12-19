@@ -40,7 +40,7 @@ One compact, Z3-verified policy & memory language (**`alang`**) powering a cohes
 | Project | Role in the Stack | Stack |
 | --- | --- | --- |
 | **[`state-loop`](https://github.com/Lin830326/state-loop)** | **State-over-Action Dual-Loop kernel** — isolation, experience crystallization, zero silent errors, 1s rollback & 11-tool MCP brain. | TypeScript · Node 24 (0 npm deps) · A-Lang Ω |
-| **[`alang`](https://github.com/Lin830326/alang)** | **Core policy & memory language (A-Lang Ω)** — Z3-proven rules & crystallized Merkle memory compiled to WASM, TS, Python, and Go (13-tool MCP). | Go · Z3 · WASM · TS · Python |
+| **[`alang`](https://github.com/Lin830326/alang)** | **Core policy & memory language (A-Lang Ω)** — Z3-proven rules & crystallized Merkle memory compiled to zero-dep WASM, TS, Python, Go, and Rust 2021 (13-tool MCP). | Go · Z3 · WASM · TS · Python · Rust |
 | **[`phycord`](https://github.com/Lin830326/phycord)** | **Zero-trust multi-window governance** — stage-sliced memory (`12×` smaller wake-up), Ed25519 approval gates & spatial workflow navigation (15-tool MCP). | Go (0 deps) · Ed25519 · A-Lang Ω |
 | **[`ui-geometry-audit`](https://github.com/Lin830326/ui-geometry-audit)** | **Screenshot-free UI verification** — zero-dependency headless Chrome/Edge geometry, occlusion, dead-control & causal auditor with optional `specs/*.alang` checks. | JavaScript · Node 24 · CDP · A-Lang Ω |
 | **[`architect-skill`](https://github.com/Lin830326/architect-skill)** | **Practitioner engineering skill (`/architect`)** — empirically benchmarked system design, production coding & Execute-Before-Deliver verification with optional A-Lang Z3 offloading. | Python · Agent Skill · A-Lang Ω |
